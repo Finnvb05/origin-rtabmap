@@ -1,0 +1,36 @@
+/**:
+  ros__parameters:
+    driver:
+      i_enable_ir: true
+      r_laser_dot_intensity: 1.0
+    pipeline_gen:
+      i_pipeline_type: RGBD
+      i_nn_type: spatial
+    stereo:
+      i_lr_check: true
+      i_subpixel: true
+      i_bilateral_sigma: 50
+      i_stereo_conf_threshold: 200
+      i_enable_speckle_filter: true
+      i_enable_spatial_filter: true
+      i_spatial_filter_hole_filling_radius: 4
+      i_spatial_filter_iterations: 3
+      i_enable_temporal_filter: true
+      i_enable_brightness_filter: true
+      i_enable_threshold_filter: true
+    left:
+      r_set_man_exposure: true
+      r_exposure: 2000
+      r_iso: 200
+      r_set_luma_denoise: true
+      r_luma_denoise: 4
+      r_set_chroma_denoise: true
+      r_chroma_denoise: 4
+    right:
+      r_set_man_exposure: true
+      r_exposure: 2000
+      r_iso: 200
+      r_set_luma_denoise: true
+      r_luma_denoise: 4
+      r_set_chroma_denoise: true
+      r_chroma_denoise: 4
