@@ -8,7 +8,7 @@ OAK4D mount.stl: The stl file for the mount with which the OAK4D was attatched t
 
 To launch and use RTAB-map, please follow the instructions for each camera respectively \
 **OAK4D**
-1. Launch oak_remap.launch.py using *ros2 launch oak_bringup oak_remap.launch.py*
+1. Launch oak_remap.launch.py using *ros2 launch oak_bringup oak_remap.launch.py*, only required for live mapping. When mapping from a bag replay, skip this step and launch the lidar relay using *python3 ~/ws/src/oak_bringup/oak_bringup/lidar_relay.py* instead (filepath may vary)
 2. Wait for the light on the OAK4D to turn green
 3. Launch RTAB-map using *ros2 launch oak_bringup rtabmap_oak.launch.py*
 4. RTAB-map should start running, press CTRL+C to stop the process and save the database
