@@ -1,4 +1,4 @@
-### Integrating the OAK4D onto the Avular Origin One for comparisson with the RealSense D435f
+### Integrating the OAK4D onto the Avular Origin One for comparison with the RealSense D435f
 
 This repository contains files to start RTAB-mapping on the Avular Origin One. The file structure is as follows: \
 OAK4D configuration files: The driver launch file and .yaml file for starting the OAK4D. \
